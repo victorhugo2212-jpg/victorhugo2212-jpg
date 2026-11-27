@@ -6,7 +6,7 @@ Sou desenvolvedor em formação com foco em lógica de programação e desenvolv
 
 ### 🚀 Tecnologias e Ferramentas
 * **Linguagens:** C++
-* **Ferramentas:** Git, GitHub, VS Community
+* **Ferramentas:** Git, GitHub, Visual Studio
 
 ---
 
