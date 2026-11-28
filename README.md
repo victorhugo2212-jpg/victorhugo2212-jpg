@@ -4,9 +4,12 @@ Sou desenvolvedor em formação com foco em lógica de programação e desenvolv
 
 ---
 
-### 🚀 Tecnologias e Ferramentas
-* **Linguagens:** C++
-* **Ferramentas:** Git, GitHub, Visual Studio
+### 🛠 Tecnologias e Ferramentas
+
+![C++](https://shields.io)
+![Git](https://shields.io)
+![GitHub](https://shields.io)
+![Visual Studio](https://shields.io)
 
 ---
 
