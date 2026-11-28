@@ -6,10 +6,12 @@ Sou desenvolvedor em formação com foco em lógica de programação e desenvolv
 
 ### 🛠 Tecnologias e Ferramentas
 
-![C++](https://shields.io)
-![Git](https://shields.io)
-![GitHub](https://shields.io)
-![Visual Studio](https://shields.io)
+| Categoria | Tecnologias |
+| :--- | :--- |
+| **Linguagens** | `C++` |
+| **Versionamento** | `Git` • `GitHub` |
+| **Ambiente (IDE)** | `Visual Studio` |
+
 
 ---
 
@@ -19,4 +21,5 @@ Sou desenvolvedor em formação com foco em lógica de programação e desenvolv
 ---
 
 ### 📫 Onde me encontrar
-* **GitHub:** [@victorhugo2212-jpg](https://github.com)
+
+* **E-mail:** [victor_hugo2212@icloud.com](mailto:victor_hugo2212@icloud.com)
